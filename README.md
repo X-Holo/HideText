@@ -1,10 +1,11 @@
 
 # Hide your text by random key
 
-This tool use random numbers to hide your text from search engines finding your internet activity. It has been deployed online: 
+This tool uses random numbers to hide your text from search engines. Deployed at:
 
-- https://hide-text.com/ (Official Domain)
-- https://hide-text.vercel.app/ (Original deployment URL, fully compatible)
+- Official: https://hide-text.com
+- Cloudflare Pages: https://hide-text.pages.dev
+- Vercel (legacy): https://hide-text.vercel.app
 
 ## Use Case
 
